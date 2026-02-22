@@ -104,8 +104,3 @@ Simulations of back-to-back scenarios (with and without a reset) confirm the des
 
 ---
 
-## 3. License
-
-Copyright (c) 2024 [Your Name/Group Name]
-
-Licensed under the MIT License. See the [LICENSE](LICENSE.txt) file for more information.
